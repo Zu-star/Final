@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <title>Contact Us — Cosmic Dine</title>
+    <link rel="stylesheet" href="CSS/P_5.css">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header d-flex flex-column">
+    <p class="navbar-brand">Cosmic Dine</p>
+    <nav class="navbar navbar-expand-lg shadow-sm navbar-dark">
+        <div class="container-fluid ">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse lol" id="navbarNav">
+                <ul class="navbar-nav ms-0 gap-4">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Main</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page2.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page3.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page4.html">Reservations</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Page5.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container my-5">
+    <div class="row justify-content-center align-items-start g-4">
+
+        <div class="col-md-4">
+            <div class="p-4 bg-dark text-light rounded-4 shadow h-100">
+                <h4 class="text-center mb-3">Follow Us</h4>
+                <ul class="list-unstyled text-center fs-5">
+                    <li class="mb-3"><i class="bi bi-tiktok me-2"></i>TikTok: @cosmicdine</li>
+                    <li class="mb-3"><i class="bi bi-instagram me-2"></i>Instagram: @cosmicdine</li>
+                    <li><i class="bi bi-whatsapp me-2"></i>WhatsApp: +7 xxx xxx xx xx</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="p-4 bg-dark text-light rounded-4 shadow">
+                <h4 class="text-center mb-4">Feedback Form</h4>
+                <form id="feedback-form" autocomplete="off">
+                    <div class="mb-3">
+                        <label for="fb-name" class="form-label">Name</label>
+                        <input required type="text" class="form-control" id="fb-name" placeholder="Your name">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="fb-email" class="form-label">Email</label>
+                        <input required type="email" class="form-control" id="fb-email" placeholder="Your email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="fb-comment" class="form-label">Comment</label>
+                        <textarea required class="form-control" id="fb-comment" rows="3" placeholder="Your message..."></textarea>
+                    </div>
+
+                    <div class="text-start">
+                        <button id="btn-send" type="submit" class="btn btn-warning fw-bold px-4">Send</button>
+                        <button id="btn-clear" type="button" class="btn btn-outline-light ms-2">Clear</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-4 bg-dark text-light rounded-4 shadow" style="height: 85%;">
+                <h4 class="text-center mb-3">Contact Info</h4>
+                <p class="mb-2"><strong>Phone:</strong> +7 xxx xxx xx xx</p>
+                <p><strong>Email:</strong> contact@cosmicdine.com</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <h2 class="mp">We Are Here</h2>
+        <div class="col">
+            <div class="map-box rounded-4 shadow"></div>
+        </div>
+    </div>
+
+
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3 class="text-white mb-0">Manage Feedback</h3>
+                <div class="d-flex gap-2">
+                    <input id="search-input" class="form-control form-control-sm" style="min-width:220px;" placeholder="Search feedback...">
+                    <button id="btn-add-new" class="btn btn-outline-light btn-sm">+ New</button>
+                </div>
+            </div>
+
+            <div class="table-wrap bg-dark rounded-4 p-3 shadow">
+                <table id="feedback-table" class="table table-dark table-striped align-middle mb-0">
+                    <thead>
+                    <tr>
+                        <th class="sortable" data-key="name">Name <i class="sort-icon bi"></i></th>
+                        <th class="sortable" data-key="email">Email <i class="sort-icon bi"></i></th>
+                        <th class="sortable" data-key="comment">Comment <i class="sort-icon bi"></i></th>
+                        <th class="sortable" data-key="date">Date <i class="sort-icon bi"></i></th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody id="feedback-tbody">
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+
+<div class="modal fade" id="feedbackModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white">
+            <div class="modal-header">
+                <h5 class="modal-title" id="feedbackModalLabel">Add Feedback</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="modal-form">
+                <div class="modal-body">
+                    <input type="hidden" id="modal-id">
+                    <div class="mb-3">
+                        <label for="modal-name" class="form-label">Name</label>
+                        <input required type="text" id="modal-name" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="modal-email" class="form-label">Email</label>
+                        <input required type="email" id="modal-email" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label for="modal-comment" class="form-label">Comment</label>
+                        <textarea required id="modal-comment" rows="3" class="form-control"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button id="modal-save" type="submit" class="btn btn-warning">Save</button>
+                    <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="confirmDeleteModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-sm modal-dialog-centered">
+        <div class="modal-content bg-dark text-white">
+            <div class="modal-body text-center">
+                <p class="mb-3">Are you sure you want to delete this feedback?</p>
+                <div class="d-flex justify-content-center gap-2">
+                    <button id="confirm-delete-btn" class="btn btn-danger">Delete</button>
+                    <button class="btn btn-outline-light" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="text-white text-center py-3">
+    <div class="container-fluid">
+        <div class="row mb-2">
+            <div class="col-md-3 text-align-center">Phone num: +7 xxx xxx xx xx</div>
+            <div class="col-md-1"></div>
+            <div class="col-md-2 text-align-center">Email: Zumi@gmail.com</div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-3 text-align-center">Opening hours: 24\7</div>
+            <div class="col-md-1"></div>
+            <div class="col-md-2 text-align-center">Address: Cho-to-tam street,56</div>
+        </div>
+    </div>
+    <p class="mb-0">© 2025 Cosmic Dine | All rights reserved.</p>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="JS/5.js"></script>
+</body>
+</html>

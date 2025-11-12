@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>About Us</title>
+    <link rel="stylesheet" href="CSS/P_3.css">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+<header class="site-header d-flex flex-column">
+    <p class="navbar-brand">Cosmic Dine</p>
+    <nav class="navbar navbar-expand-lg shadow-sm navbar-dark">
+        <div class="container-fluid ">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse lol" id="navbarNav">
+                <ul class="navbar-nav ms-0 gap-4">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Main</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page2.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="Page3.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page4.html">Reservations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Page5.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container flex-grow-1 my-5">
+    <table class="table table-striped table-hover table-bordered align-middle text-center cosmic-table">
+        <thead>
+        <tr>
+            <th>Type of Table</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Standard Table</td>
+            <td>Perfect for casual dining, seats up to 4 guests.</td>
+            <td>$20</td>
+        </tr>
+        <tr>
+            <td>Family Table</td>
+            <td>Spacious seating for up to 6 guests with a cozy view.</td>
+            <td>$35</td>
+        </tr>
+        <tr>
+            <td>VIP Lounge</td>
+            <td>Private section with premium service and drinks.</td>
+            <td>$60</td>
+        </tr>
+        <tr>
+            <td>Sky View Table</td>
+            <td>Exclusive spot under the stars with panoramic dome view.</td>
+            <td>$80</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="row">
+        <div class="col-lg-12 team mt-3">
+            <h5>Our Team</h5>
+        </div>
+    </div>
+    <div class="row d-flex justify-content-center mt-4 ">
+        <div class="col-lg-3  text-center">
+            <img src="IMG/A1.jpg" alt="Alien 1" loading="lazy">
+            <h5 class="cos mt-3">First alien</h5>
+        </div>
+        <div class="col-lg-3 text-center">
+            <img src="IMG/A2.jpg" alt="Alien 2" loading="lazy">
+            <h5 class="cos mt-3">Second alien</h5>
+        </div>
+        <div class="col-lg-3 text-center">
+            <img src="IMG/A3.jpg" alt="It's me. Alien 3" loading="lazy">
+            <h5 class="cos mt-3">Third alien. It's me</h5>
+        </div>
+
+    </div>
+
+
+    <section id="gallery-section" class="my-5">
+        <h2 class="text-white mb-3">Our Gallery</h2>
+
+
+        <div class="mb-4">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="gallery filters">
+                <button type="button" class="btn btn-outline-light filter-btn active" data-filter="all">All</button>
+                <button type="button" class="btn btn-outline-light filter-btn" data-filter="nature">Nature</button>
+                <button type="button" class="btn btn-outline-light filter-btn" data-filter="architecture">Architecture</button>
+                <button type="button" class="btn btn-outline-light filter-btn" data-filter="portraits">Portraits</button>
+            </div>
+        </div>
+
+
+        <div class="row" id="gallery-grid"></div>
+    </section>
+
+
+    <div id="lightbox" class="d-none">
+        <div class="lb-backdrop"></div>
+        <div class="lb-content">
+            <button class="lb-close" aria-label="Close">&times;</button>
+            <button class="lb-prev" aria-label="Previous">&lsaquo;</button>
+            <img src="" alt="" class="lb-img img-fluid" />
+            <button class="lb-next" aria-label="Next">&rsaquo;</button>
+            <div class="lb-caption text-center mt-2 text-white"></div>
+        </div>
+    </div>
+
+
+
+    <h2 class="Faq">FAQ</h2>
+
+    <div>
+        <div class="accordion my-accordion" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true">
+                        When will restaurant open?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        On november 4, 2025.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                        Would you be able to eat an alien, FR?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        No...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+
+<footer class="text-white text-center py-3">
+    <div class="container-fluid">
+        <div class="row mb-2">
+            <div class="col-md-3 text-align-center">Phone num: +7 xxx xxx xx xx</div>
+            <div class="col-md-1"></div>
+            <div class="col-md-2 text-align-center">Email: Zumi@gmail.com</div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-3 text-align-center">Opening hours: 24\7</div>
+            <div class="col-md-1"></div>
+            <div class="col-md-2 text-align-center">Address: Cho-to-tam street,56</div>
+        </div>
+    </div>
+    <p class="mb-0">© 2025 Cosmic Dine | All rights reserved.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="JS/3.js"></script>
+</body>
+</html>
